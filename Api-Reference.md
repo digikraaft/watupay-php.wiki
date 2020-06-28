@@ -40,4 +40,4 @@
 * `setApiKey(string $apiKey): void`
 
 ## WatupayEncryption
-* `encrypt($data, $key, $iv, $blockSize, $mode): String`
+* `encrypt(string $data, string $key, string $iv, int $blockSize, string $mode): String`
