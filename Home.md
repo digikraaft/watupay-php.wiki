@@ -124,14 +124,14 @@ try{
 To encrypt sensitive data before sending to the API, use the `WatupayEncryption::encrypt($data, $key, $iv, $blockSize, $mode)` method
 
 ## Documentation
-For detailed documentation, check the wiki page [here](../wiki).
+For detailed documentation, check the wiki page [here](../wiki/Api-Reference).
 Also, check the [Watupay Documentation](https://docs.watu.global/?version=latest) for details on input parameters.
 
 ## More Good Stuff
 Check [here](https://github.com/digikraaft) for more awesome free stuff!
 
 ## API Reference
-Click [here](../wiki)
+Click [here](../wiki/Api-Reference)
 
 
 
